@@ -2,4 +2,4 @@
 
 Arjun Jakkipally
 
-Contact me at kita@kitaaura.com
+Contact me at jakkipally@gmail.com
