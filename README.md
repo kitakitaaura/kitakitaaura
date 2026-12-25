@@ -1,3 +1,5 @@
+[![kita, a flower field at night with two people dancing](banner.gif)](https://kitaaura.com)
+
 ## yo
 
 Arjun Jakkipally
