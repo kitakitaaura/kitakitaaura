@@ -1,5 +1,3 @@
-[![kita, a flower field at night with two people dancing](banner.gif)](https://kitaaura.com)
-
 Arjun Jakkipally
 
 High School Student at Green Level High School
